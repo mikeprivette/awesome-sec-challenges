@@ -7,6 +7,7 @@ There are a lot of great security challenges on the Internet, but it's hard to k
 If you'd like to contribute, please see the [contribution guidelines](contributing.md).
 
 ## Contents
+- [RustChain](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity blockchain. Old computers earn more than new ones.
 
 - [Created By](#created-by)
 - [Capture The Flag](#capture-the-flag)
