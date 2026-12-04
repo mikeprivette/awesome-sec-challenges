@@ -57,6 +57,7 @@ If you'd like to contribute, please see the [contribution guidelines](contributi
 
 *This is a list of platforms that let you organize, host, and participate in competitive CTF events or platforms that let you do gamified security challenges, and a list of traditional CTF challenges that leverage mostly SSH or VPN sessions.*
 
+- [CyberHx](https://cyberhx.com/) - A CTF platform to organize and host Jeopardy-style events, with free public CTFs covering web, crypto, forensics, OSINT, and pwn.
 - [Facebook CTF](https://github.com/facebookarchive/fbctf) - A CTF platform by Facebook to host Jeopardy and “King of the Hill” style Capture the Flag competitions.
 - [HackTheBox](https://www.hackthebox.eu/) - A CTF site to work on your pentesting skills.
 - [HackThisSite](https://www.hackthissite.org/) - A CTF site to practice your ethical hacking skills.
