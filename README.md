@@ -57,6 +57,7 @@ If you'd like to contribute, please see the [contribution guidelines](contributi
 
 *This is a list of platforms that let you organize, host, and participate in competitive CTF events or platforms that let you do gamified security challenges, and a list of traditional CTF challenges that leverage mostly SSH or VPN sessions.*
 
+- [Break the Grader](https://github.com/dmar1313/break-the-grader) - Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings.
 - [Facebook CTF](https://github.com/facebookarchive/fbctf) - A CTF platform by Facebook to host Jeopardy and “King of the Hill” style Capture the Flag competitions.
 - [HackTheBox](https://www.hackthebox.eu/) - A CTF site to work on your pentesting skills.
 - [HackThisSite](https://www.hackthissite.org/) - A CTF site to practice your ethical hacking skills.
